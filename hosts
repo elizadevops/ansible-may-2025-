@@ -1,0 +1,8 @@
+[dev]
+vm1 ansible_host=54.175.1.15
+vm2 ansible_host=3.95.214.86
+vm3 ansible_host=54.87.141.87
+[qa]
+vm4 ansible_host=54.226.198.191
+vm5 ansible_host=54.234.9.154
+vm6 ansible_host=34.229.165.53 ansible_user=ec2-user
