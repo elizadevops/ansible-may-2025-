@@ -1,0 +1,14 @@
+- hosts: all
+  become: yes
+  tasks:
+    - name: Install Apache
+      import_tasks: apache.yml
+
+    - name: Install PHP packages
+      import_tasks: php.yml
+
+    - name: Install WordPress
+      import_tasks: wordpress.yml
+
+    - name: Install database
+      import_tasks: db.yml
